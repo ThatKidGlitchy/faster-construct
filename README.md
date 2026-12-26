@@ -29,6 +29,27 @@ Ease the survival building process with Construct, an addon designed to help you
     </a>
 </div>
 
+## Benchmarks
+
+This is a changed copy of [ForestOfLight's Construct](https://github.com/ForestOfLight/Construct) that shows holograms faster. You can download it [here](https://github.com/ThatKidGlitchy/Construct/releases/tag/v1.2.4-faster).
+
+Original Construct v1.2.4 → this version:
+
+| Structure | Whole structure appears | Switching layers | Moving it |
+|---|---|---|---|
+| 8x8x8 | 1.9 s → 0.7 s | 0.3 s → 0.2 s | 1.9 s → 0.6 s |
+| 16x16x16 | 14 s → 3.6 s | 0.9 s → 0.3 s | 14 s → 3.4 s |
+| 50x5x50 | 42 s → 8.4 s | 8.4 s → 1.4 s | 42 s → 6.9 s |
+| 24x24x24 | 46 s → 10 s | 2.0 s → 0.5 s | 46 s → 9.1 s |
+| 32x32x32 | 109 s → 20 s | 3.5 s → 0.7 s | 109 s → 19 s |
+| 48x32x48 | 246 s → 40 s | 7.8 s → 1.4 s | 246 s → 40 s |
+| 64x32x64 | 437 s → 69 s | 14 s → 2.3 s | 437 s → 67 s |
+| 100x20x100 | 667 s → 98 s | 33 s → 4.9 s | 667 s → 95 s |
+| 64x64x64 | 874 s → 132 s | 14 s → 2.1 s | 874 s → 129 s |
+| 128x32x128 | 1748 s → 252 s | 55 s → 7.2 s | 1748 s → 249 s |
+
+These times come from running both versions in a simulation of the game, with the drawing speed measured in Minecraft on one PC. Times in the real game will be a bit different.
+
 ## Usage
 
 Construct's latest release can be downloaded from its [Releases Page](https://github.com/ForestOfLight/Construct/releases) right here on GitHub. Install it just like any other addon, though make sure the Beta APIs experiment is enabled!
