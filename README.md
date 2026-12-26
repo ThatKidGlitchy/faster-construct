@@ -13,22 +13,6 @@
 
 ---
 
-Ease the survival building process with Construct, an addon designed to help you transfer your builds from creative to survival. Construct offers these convenient features and more:
-
-- **Structure Hologram**
-- **Block Validation**: Highlights incorrect blocks.
-- **Easy Place**: Always places blocks correctly.
-- **Material Grabbing**: Pulls required materials from chests in just one click.
-- **Layered Building**: Build structures in layers.
-- **Structure Management**: Create and edit many structures at once.
-- **Structure Importing**: Import structures from other worlds quickly and easily.
-
-<div align="center">
-    <a href="./demo.gif">
-        <img src="./demo.gif" alt="Construct Structure Demo" height="350">
-    </a>
-</div>
-
 ## Benchmarks
 
 This is a changed copy of [ForestOfLight's Construct](https://github.com/ForestOfLight/Construct) that shows holograms faster. You can download it [here](https://github.com/ThatKidGlitchy/faster-construct/releases/tag/v1.2.4-faster).
@@ -49,6 +33,24 @@ Original Construct v1.2.4 → this version:
 | 128x32x128 | 1748 s → 252 s | 55 s → 7.2 s | 1748 s → 249 s |
 
 These times come from running both versions in a simulation of the game, with the drawing speed measured in Minecraft on one PC. Times in the real game will be a bit different.
+
+---
+
+Ease the survival building process with Construct, an addon designed to help you transfer your builds from creative to survival. Construct offers these convenient features and more:
+
+- **Structure Hologram**
+- **Block Validation**: Highlights incorrect blocks.
+- **Easy Place**: Always places blocks correctly.
+- **Material Grabbing**: Pulls required materials from chests in just one click.
+- **Layered Building**: Build structures in layers.
+- **Structure Management**: Create and edit many structures at once.
+- **Structure Importing**: Import structures from other worlds quickly and easily.
+
+<div align="center">
+    <a href="./demo.gif">
+        <img src="./demo.gif" alt="Construct Structure Demo" height="350">
+    </a>
+</div>
 
 ## Usage
 
