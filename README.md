@@ -31,7 +31,7 @@ Ease the survival building process with Construct, an addon designed to help you
 
 ## Benchmarks
 
-This is a changed copy of [ForestOfLight's Construct](https://github.com/ForestOfLight/Construct) that shows holograms faster. You can download it [here](https://github.com/ThatKidGlitchy/Construct/releases/tag/v1.2.4-faster).
+This is a changed copy of [ForestOfLight's Construct](https://github.com/ForestOfLight/Construct) that shows holograms faster. You can download it [here](https://github.com/ThatKidGlitchy/faster-construct/releases/tag/v1.2.4-faster).
 
 Original Construct v1.2.4 → this version:
 
